@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+
+# Isaac Sim cache
+kit/logs/
+kit/data/
+*.log
+
+# Large dataset (download separately from nuscenes.org)
+data/

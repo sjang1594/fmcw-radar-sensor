@@ -1,0 +1,22 @@
+[package]
+version = "0.1.0"
+category = "Simulation"
+title = "FMCW Radar Sensor"
+description = "Physics-based FMCW Radar sensor extension. Ray casting via Warp, IF signal synthesis, Range/Doppler FFT via cuFFT."
+authors = ["fmcw-radar-dev"]
+keywords = ["radar", "fmcw", "sensor", "automotive", "signal processing"]
+writeTarget.kit = true
+
+[dependencies]
+"isaacsim.core.api"               = {}
+"isaacsim.core.simulation_manager" = {}
+"omni.kit.pip_archive"            = {}   # numpy
+"omni.timeline"                   = {}
+"omni.usd"                        = {}
+"omni.warp.core"                  = {}   # Warp GPU kernels (ray casting)
+
+[[python.module]]
+name = "fmcw.radar.sensor"
+
+[[test]]
+dependencies = []

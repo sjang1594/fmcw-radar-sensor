@@ -1,0 +1,21 @@
+[package]
+version = "0.1.0"
+category = "Simulation"
+title = "EO/IR Dual-Modal Sensor"
+description = "Physics-based LWIR thermal + VIS camera sensor. Planck radiance, Beer-Lambert attenuation, NETD noise model. Pinhole camera via Warp BVH."
+authors = ["eoir-sensor-dev"]
+keywords = ["camera", "thermal", "lwir", "eoir", "sensor", "automotive"]
+writeTarget.kit = true
+
+[dependencies]
+"isaacsim.core.api" = {}
+"omni.timeline"     = {}
+"omni.usd"          = {}
+"omni.warp.core"    = {}
+"omni.kit.pip_archive" = {}   # numpy, scipy
+
+[[python.module]]
+name = "eoir.sensor"
+
+[[test]]
+dependencies = []
